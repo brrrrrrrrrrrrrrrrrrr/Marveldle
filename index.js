@@ -1,18 +1,20 @@
-IronMan = [["<img src='Pictures/Iron Man.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Energy","Flight","Technological"],["Earth"],["Avengers"],["Movies"]];
+IronMan = [["<img src='Pictures/Iron Man.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Energy","Flight","Technological"],["Earth"],["Avengers", "Stark Industries"],["Movies"]];
 Cap = [["<img src='Pictures/Captain America (Steve Rogers).png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Strength", "Agility", "Resistance", "Regeneration"],["Earth"],["Avengers", "S.H.I.E.L.D."],["Movies"]];
-spid = [["<img src='Pictures/Spider-Man.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Strength", "Agility", "Resistance", "Regeneration", "Perception"],["Earth"],["Avengers"],["Movies"]];
+spid = [["<img src='Pictures/Spider-Man.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Strength", "Agility", "Resistance", "Regeneration", "Perception", "Wall-Crawling"],["Earth"],["Avengers"],["Movies"]];
 LokiSac = [["<img src='Pictures/Loki (Sacred Timeline).png' height='128px' width='128px'>"],["Male"],["Antihero"],["Frost Giant"],["Strength", "Resistance", "Regeneration", "Magic", "Elemental"],["Jotunheim"],["Revengers"],["Movies"]];
 LokiVar = [["<img src='Pictures/Loki (Variant L1130).png' height='128px' width='128px'>"],["Male"],["Antihero"],["Frost Giant"],["Strength", "Resistance", "Regeneration", "Magic", "Perception", "Elemental"],["Jotunheim"],["TVA"],["Movies", "Live action series"]];
 Thor = [["<img src='Pictures/Thor.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Asgardian"],["Strength", "Resistance", "Regeneration", "Elemental"],["Asgard"],["Avengers", "Revengers", "Guardians of the Galaxy"],["Movies"]];
 Myst = [["<img src='Pictures/Mysterio.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["Technological"],["Earth"],["None"],["Movies"]];
 Quake = [["<img src='Pictures/Quake.png' height='128px' width='128px'>"],["Female"],["Agent"],["Inhuman"],["Elemental"],["Earth"],["S.H.I.E.L.D."],["Live action series"]];
 Quick = [["<img src='Pictures/Quicksilver.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Speed"],["Earth"],["Avengers"],["Movies"]];
+Ramonda = [["<img src='Pictures/Ramonda.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["None"],["Movies"]];
 Starlord = [["<img src='Pictures/Star-Lord.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Celestial"],["None"],["Earth"],["Guardians of the Galaxy", "Ravagers"],["Movies"]];
 AdamW = [["<img src='Pictures/Adam Warlock.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Sovereign"],["Strength", "Energy", "Resistance", "Flight"],["Sovereign"],["Guardians of the Galaxy"],["Movies"]];
 AliceW = [["<img src='Pictures/Alice Wu-Gulliver.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["Resistance", "Magic"],["Earth"],["Agatha's Coven"],["Live action series"]];
 BlackWid = [["<img src='Pictures/Black Widow.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human"],["None"],["Earth"],["Avengers", "S.H.I.E.L.D.", "Red Room"],["Movies"]];
 SamW = [["<img src='Pictures/Captain America (Sam Wilson).png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Flight", "Technological"],["Earth"],["Avengers"],["Movies", "Live action series"]];
 Deadpool = [["<img src='Pictures/Deadpool.png' height='128px' width='128px'>"],["Male"],["Antihero"],["Human", "Mutate"],["Strength", "Regeneration", "Perception"],["Earth"],["TVA"],["Movies"]];
+Invis = [["<img src='Pictures/Invisible Woman.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human", "Mutate"],["Kinesis", "Invisibility", "Force Fields"],["Earth"],["Fantastic Four"],["Movies"]];
 IronH = [["<img src='Pictures/Ironheart.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human"],["Energy", "Magic", "Flight", "Technological"],["Earth"],["Hood's gang"],["Movies", "Live action series"]];
 JackR = [["<img src='Pictures/Jack Russell.png' height='128px' width='128px'>"],["Male"],["Unknown"],["Human", "Werewolf"],["Agility", "Resistance", "Regeneration", "Perception", "Shapeshifting"],["Earth"],["None"],["Movies"]];
 Kingpin = [["<img src='Pictures/Kingpin.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["None"],["Earth"],["None"],["Live action series"]];
@@ -22,13 +24,13 @@ SheHulk = [["<img src='Pictures/She-Hulk.png' height='128px' width='128px'>"],["
 Teefs = [["<img src='Pictures/Teefs.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Cyborg", "Halfworlder"],["Technological"],["Halfworld"],["None"],["Movies"]];
 Uatu = [["<img src='Pictures/Uatu.png' height='128px' width='128px'>"],["Male"],["Unknown"],["Watcher"],["Strength", "Energy", "Resistance", "Regeneration", "Perception", "Flight", "Shapeshifting", "Invisibility", "Interdimensional Travel", "Speed"],["Unknown"],["Order of the Watchers"],["Animation"]];
 USAg = [["<img src='Pictures/U.S. Agent.png' height='128px' width='128px'>"],["Male"],["Antihero"],["Human", "Mutate"],["Strength", "Resistance", "Regeneration"],["Earth"],["Thunderbolts", "New Avengers"],["Movies", "Live action series"]];
-WarM = [["<img src='Pictures/War Machine.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Energy", "Flight", "Technological"],["Earth"],["Avengers"],["Movies", "Live action series"]];
+WarM = [["<img src='Pictures/War Machine.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Energy", "Flight", "Technological"],["Earth"],["Avengers", "Stark Industries"],["Movies", "Live action series"]];
 Wasp = [["<img src='Pictures/Wasp.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human"],["Energy", "Flight", "Technological", "Shapeshifting"],["Earth"],["None"],["Movies"]];
 Whiplash = [["<img src='Pictures/Whiplash.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["Energy", "Technological"],["Earth"],["None"],["Movies"]];
 WillMax = [["<img src='Pictures/William Maximoff.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Energy", "Magic", "Flight", "Psychic", "Kinesis", "Pocket Dimension"],["Earth"],["Agatha's Coven"],["Live action series"]];
 WinterSol = [["<img src='Pictures/Winter Soldier.png' height='128px' width='128px'>"],["Male"],["Antihero"],["Human", "Mutate", "Cyborg"],["Strength", "Agility", "Resistance", "Regeneration"],["Earth"],["Hydra", "Thuderbolts", "New Avengers"],["Movies", "Live action series"]];
 Wong = [["<img src='Pictures/Wong.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Magic", "Interdimensional Travel", "Pocket Dimension", "Summoning"],["Earth"],["Master of Mystic Arts"],["Movies", "Live action series"]];
-Abom = [["<img src='Pictures/Abomination.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human", "Mutate"],["Strength", "Resistance", "Regeneration", "Shapeshifting"],["Earth"],["None"],["Live action series"]];
+Abom = [["<img src='Pictures/Abomination.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human", "Mutate"],["Strength", "Resistance", "Regeneration", "Shapeshifting"],["Earth"],["None"],["Movies", "Live action series"]];
 Aldr = [["<img src='Pictures/Aldrich Killian.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human", "Mutate"],["Strength", "Regeneration", "Elemental"],["Earth"],["A.I.M."],["Movies"]];
 Ebony = [["<img src='Pictures/Ebony Maw.png' height='128px' width='128px'>"],["Male"],["Villain"],["Unknown"],["Flight", "Kinesis"],["Unknown"],["Black Order"],["Movies"]];
 Echo = [["<img src='Pictures/Echo.png' height='128px' width='128px'>"],["Female"],["Antihero"],["Human"],["Regeneration", "Perception", "Psychic"],["Earth"],["None"],["Live action series"]];
@@ -96,7 +98,7 @@ Ajak = [["<img src='Pictures/Ajak.png' height='128px' width='128px'>"],["Female"
 Alioth = [["<img src='Pictures/Alioth.png' height='128px' width='128px'>"],["Male"],["Unknown"],["Unknown"],["Energy", "Kinesis"],["Unknown"],["None"],["Movies", "Live action series"]];
 America = [["<img src='Pictures/America Chavez.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Fuertona"],["Interdimensional Travel"],["Utopian Parallel"],["Master of Mystic Arts"],["Movies"]];
 Aneka = [["<img src='Pictures/Aneka.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human"],["Strength", "Resistance", "Flight"],["Earth"],["Midnight Angels", "Dora Milaje"],["Movies"]];
-AntMan = [["<img src='Pictures/Ant-Man.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Shapeshifting", "Technological"],["Earth"],["Avengers"],["Movies"]];
+AntMan = [["<img src='Pictures/Ant-Man.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human"],["Shapeshifting", "Technological"],["Earth"],["Avengers", "XCON Security Consultants"],["Movies"]];
 Arishem = [["<img src='Pictures/Arishem.png' height='128px' width='128px'>"],["Male"],["Unknown"],["Celestial"],["Strength", "Energy", "Resistance", "Regeneration", "Perception", "Elemental", "Kinesis", "Teleportation"],["Unknown"],["None"],["Movies"]];
 Ayo = [["<img src='Pictures/Ayo.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["Dora Milaje"],["Movies", "Live action series"]];
 Ghost = [["<img src='Pictures/Ghost.png' height='128px' width='128px'>"],["Female"],["Antihero"],["Human", "Mutate"],["Strength", "Shapeshifting", "Invisibility"],["Earth"],["S.H.I.E.L.D.", "Thuderbolts", "New Avengers"],["Movies"]];
@@ -114,7 +116,7 @@ Sprite = [["<img src='Pictures/Sprite.png' height='128px' width='128px'>"],["Fem
 Sylvie = [["<img src='Pictures/Sylvie.png' height='128px' width='128px'>"],["Female"],["Antihero"],["Frost Giant"],["Strength", "Resistance", "Regeneration", "Magic", "Elemental"],["Jotunheim"],["None"],["Live action series"]];
 Zelma = [["<img src='Pictures/Zelma Stanton.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["Magic", "Perception", "Interdimensional Travel"],["Earth"],["None"],["Live action series"]];
 CaptainM = [["<img src='Pictures/Captain Marvel.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human", "Mutate"],["Strength", "Energy", "Resistance", "Regeneration", "Flight"],["Earth"],["Avengers", "Star Force"],["Movies", "Live action series"]];
-Daredevil = [["<img src='Pictures/Daredevil.png' height='128px' width='128px'>"],["Male"],["Vigilante"],["Human", "Mutate"],["Perception"],["Earth"],["Defenders"],["Movies", "Live action series"]];
+Daredevil = [["<img src='Pictures/Daredevil.png' height='128px' width='128px'>"],["Male"],["Vigilante"],["Human", "Mutate"],["Perception"],["Earth"],["Defenders", "Nelson, Murdock & Page"],["Movies", "Live action series"]];
 DeathD = [["<img src='Pictures/Death Dealer.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["None"],["Earth"],["Ten Rings"],["Movies"]];
 Dormammu = [["<img src='Pictures/Dormammu.png' height='128px' width='128px'>"],["Male"],["Villain"],["Faltine"],["Energy", "Resistance", "Magic", "Kinesis"],["Dark Dimension"],["None"],["Movies"]];
 Drax = [["<img src='Pictures/Drax the Destroyer.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Kylosian"],["Strength", "Resistance", "Regeneration"],["Kylos"],["Guardians of the Galaxy"],["Movies"]];
@@ -149,12 +151,12 @@ Lilia = [["<img src='Pictures/Lilia Calderu.png' height='128px' width='128px'>"]
 Luis = [["<img src='Pictures/Luis.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Human"],["None"],["Earth"],["XCON Security", "Consultants"],["Movies"]];
 Zemo = [["<img src='Pictures/Baron Zemo.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["None"],["Earth"],["None"],["Movies", "Live action series"]];
 Cassandra = [["<img src='Pictures/Cassandra Nova.png' height='128px' width='128px'>"],["Female"],["Villain"],["Mutant"],["Psychic", "Kinesis", "Interdimensional Travel", "Teleportation"],["Earth"],["None"],["Movies"]];
-Namor = [["<img src='Pictures/Batroc.png' height='128px' width='128px'>"],["Male"],["Antihero"],["Human"],["None"],["Earth"],["None"],["Movies", "Live action series"]];
+Namor = [["<img src='Pictures/Namor.png' height='128px' width='128px'>"],["Male"],["Villain"],["Mutant", "Talokanil"],["Strength", "Resistance", "Regeneration", "Perception", "Elemental", "Flight", "Psychic"],["Earth"],["None"],["Movies"]];
 Valkyrie = [["<img src='Pictures/Valkyrie.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Asgardian"],["Strength", "Resistance", "Regeneration"],["Asgard"],["Revengers"],["Movies"]];
-Vision = [["<img src='Pictures/Vision.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Robot"],["Strength", "Energy", "Resistance", "Regeneration","Flight", "Shapeshifting"],["Earth"],["Avengers"],["Movies", "Live action series"]];
+Vision = [["<img src='Pictures/Vision.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Robot"],["Strength", "Energy", "Resistance", "Regeneration","Flight", "Shapeshifting", "Technological"],["Earth"],["Avengers"],["Movies", "Live action series"]];
 Volstagg = [["<img src='Pictures/Volstagg.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Asgardian"],["Strength", "Resistance", "Regeneration"],["Asgard"],["Warriors Three"],["Movies"]];
 Nakia = [["<img src='Pictures/Nakia.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human"],["None"],["Earth"],["None"],["Movies"]];
-Natalie = [["<img src='Pictures/N.A.T.A.L.I.E..png' height='128px' width='128px'>"],["Male"],["Supporting"],["Artificial Intelligence"],["Technological"],["Earth"],["None"],["Live action series"]];
+Natalie = [["<img src='Pictures/N.A.T.A.L.I.E..png' height='128px' width='128px'>"],["other"],["Supporting"],["Artificial Intelligence"],["Technological"],["Earth"],["None"],["Live action series"]];
 Nebula = [["<img src='Pictures/Nebula.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Luphomoid"],["Strength", "Agility", "Resistance", "Regeneration", "Technological", "Shapeshifting"],["Luphom"],["Avengers", "Guardians of the Galaxy", "Black Order"],["Movies"]];
 Makkari = [["<img src='Pictures/Makkari.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Eternal"],["Strength", "Resistance", "Regeneration", "Speed"],["Worldforge"],["Eternals"],["Movies"]];
 Malekith = [["<img src='Pictures/Malekith.png' height='128px' width='128px'>"],["Male"],["Villain"],["Dark Elf"],["Strength", "Energy", "Resistance", "Regeneration", "Kinesis"],["Svartalfheim"],["None"],["Movies"]];
@@ -162,6 +164,38 @@ Mantis = [["<img src='Pictures/Mantis.png' height='128px' width='128px'>"],["Fem
 Miek = [["<img src='Pictures/Miek.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Sakaaran"],["Strength", "Resistance", "Technological"],["Sakaar"],["None"],["Movies"]];
 Minutes = [["<img src='Pictures/Miss Minutes.png' height='128px' width='128px'>"],["Other"],["Villain"],["Artificial Intelligence"],["Technological", "Shapeshifting"],["Unknown"],["TVA"],["Live action series"]];
 Morris = [["<img src='Pictures/Morris.png' height='128px' width='128px'>"],["Male"],["Unknown"],["Dijiang"],["Perception", "Flight"],["Talo"],["None"],["Movies", "Live action series"]];
+Fantastic = [["<img src='Pictures/Mister Fantastic.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Shapeshifting"],["Earth"],["Fantastic Four"],["Movies"]];
+Scarab = [["<img src='Pictures/Scarlet Scarab.png' height='128px' width='128px'>"],["Female"],["Superhero"],["Human"],["Strength", "Resistance", "Regeneration", "Flight", "Summoning"],["Earth"],["None"],["Live action series"]];
+ReedIll = [["<img src='Pictures/Mister Fantastic (Illuminati Assembled Universe).png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Shapeshifting"],["Earth"],["Fantastic Four", "Illuminati"],["Movies"]];
+Yon = [["<img src='Pictures/Yon-Rogg.png' height='128px' width='128px'>"],["Male"],["Villain"],["Kree"],["Strength", "Resistance", "Regeneration", "Kinesis"],["Hala"],["Star Force"],["Movies"]];
+HumanTorch = [["<img src='Pictures/Human Torch.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Resistance", "Elemental", "Flight"],["Earth"],["Fantastic Four"],["Movies"]];
+HumanTorchDeadpool = [["<img src='Pictures/Human Torch (Deadpool and Wolverine).png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Resistance", "Elemental", "Flight"],["Earth"],["Fantastic Four"],["Movies"]];
+Talos = [["<img src='Pictures/Talos.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Skrull"],["Strength", "Resistance", "Shapeshifting"],["Skrullos"],["S.H.I.E.L.D."],["Movies", "Live action series"]];
+Taweret = [["<img src='Pictures/Taweret.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Ennead"],["Resistance", "Psychic"],["Unknown"],["None"],["Live action series"]];
+TheThing = [["<img src='Pictures/The Thing.png' height='128px' width='128px'>"],["Male"],["Superhero"],["Human", "Mutate"],["Strength", "Resistance"],["Earth"],["Fantastic Four"],["Movies"]];
+Modok = [["<img src='Pictures/M.O.D.O.K..png' height='128px' width='128px'>"],["Male"],["Villain"],["Human", "Mutate", "Cyborg"],["Energy", "Resistance", "Flight", "Technological"],["Earth"],["None"],["Movies"]];
+Christine = [["<img src='Pictures/Christine Palmer.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["None"],["Movies"]];
+Karen = [["<img src='Pictures/Karen Page.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["Nelson, Murdock & Page"],["Live action series"]];
+May = [["<img src='Pictures/May Parker.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["None"],["Movies"]];
+Ammit = [["<img src='Pictures/Ammit.png' height='128px' width='128px'>"],["Female"],["Villain"],["Ennead"],["Strength", "Energy", "Resistance", "Regeneration", "Perception", "Shapeshifting", "Summoning"],["Unknown"],["None"],["Live action series"]];
+Arthur = [["<img src='Pictures/Arthur Harrow.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["Strength", "Energy", "Resistance", "Regeneration", "Summoning"],["Earth"],["None"],["Live action series"]];
+Katy = [["<img src='Pictures/Katy Chen.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["None"],["Movies"]];
+FlagS = [["<img src='Pictures/Flag Smasher.png' height='128px' width='128px'>"],["Female"],["Villain"],["Human", "Mutate"],["Strength", "Resistance", "Regeneration"],["Earth"],["Flag Smashers"],["Live action series"]];
+Jasper = [["<img src='Pictures/Jasper Sitwell.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["None"],["Earth"],["Hydra", "S.H.I.E.L.D."],["Movies", "Live action series"]];
+Silver = [["<img src='Pictures/Silver Surfer.png' height='128px' width='128px'>"],["Female"],["Villain"],["Zenn Lavian"],["Strength", "Energy", "Resistance", "Flight", "Shapeshifting"],["Zenn La"],["None"],["Movies"]];
+Surtur = [["<img src='Pictures/Surtur.png' height='128px' width='128px'>"],["Male"],["Villain"],["Fire Demon"],["Strength", "Resistance", "Elemental"],["Muspelheim"],["None"],["Movies"]];
+Dar = [["<img src='Pictures/Dar-Benn.png' height='128px' width='128px'>"],["Female"],["Villain"],["Kree"],["Strength", "Energy", "Resistance", "Regeneration", "Force Fields"],["Hala"],["Star Force", "Accusers"],["Movies"]];
+Foggy = [["<img src='Pictures/Foggy Nelson.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Human"],["None"],["Earth"],["Nelson, Murdock & Page"],["Live action series"]];
+Galactus = [["<img src='Pictures/Galactus.png' height='128px' width='128px'>"],["Male"],["Villain"],["Taa An"],["Strength", "Energy", "Resistance", "Kinesis"],["Taa"],["None"],["Movies"]];
+Giah = [["<img src=\"Pictures/G'iah.png\" height='128px' width='128px'>"],["Female"],["Superhero"],["Skrull"],["Strength", "Energy", "Resistance", "Elemental", "Flight", "Shapeshifting", "Psychic"],["Skrullos"],["None"],["Live action series"]];
+Harley = [["<img src='Pictures/Harley Keener.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Human"],["None"],["Earth"],["None"],["Movies"]];
+Herbie = [["<img src='Pictures/H.E.R.B.I.E..png' height='128px' width='128px'>"],["Other"],["Supporting"],["Robot"],["Technological"],["Earth"],["None"],["Movies"]];
+HunterB = [["<img src='Pictures/B-15.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["TVA"],["Movies", "Live action series"]];
+Mj = [["<img src='Pictures/Michelle Jones.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["None"],["Movies"]];
+Ned = [["<img src='Pictures/Ned Leeds.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Human"],["Magic"],["Earth"],["None"],["Movies"]];
+Zuri = [["<img src='Pictures/Zuri.png' height='128px' width='128px'>"],["Male"],["Supporting"],["Human"],["None"],["Earth"],["None"],["Movies"]];
+Xialing = [["<img src='Pictures/Xu Xialing.png' height='128px' width='128px'>"],["Female"],["Supporting"],["Human"],["None"],["Earth"],["Ten Rings"],["Movies", "Live action series"]];
+Justin = [["<img src='Pictures/Justin Hammer.png' height='128px' width='128px'>"],["Male"],["Villain"],["Human"],["None"],["Earth"],["Hammer Industries"],["Movies"]];
 const allchars = [IronMan, Cap, spid, LokiSac, LokiVar, Thor, 
     Myst, Quake, Quick, Starlord, AdamW, AliceW, BlackWid,
     SamW, Deadpool, IronH, JackR, Kingpin, Mandarin, ScarletW,
@@ -184,10 +218,14 @@ const allchars = [IronMan, Cap, spid, LokiSac, LokiVar, Thor,
     Jennifer, Kaecilius, Kahhori, Kate, Khonshu, Kingo, Korg,
     MsMarvel, Batroc, Laufey, Lilia, Luis, Zemo, Cassandra, Namor,
     Valkyrie, Vision, Volstagg, Nakia, Natalie, Nebula, Makkari, Malekith, Mantis,
-    Miek, Minutes, Morris];
+    Miek, Minutes, Morris, Ramonda, Invis, Fantastic, Scarab, ReedIll, Yon,
+    HumanTorch, HumanTorchDeadpool, Talos, Taweret, Thing, Modok,
+    Christine, Karen, May, Ammit, Arthur, Katy, FlagS, Jasper, Silver, Surtur, Dar,
+    Foggy, Galactus, Giah, Harley, Herbie, HunterB, Mj, Ned, Zuri, Xialing, Justin];
 const GuessArea = document.getElementById("Guess");
 const Input = document.getElementById("input");
-const randomChar = allchars[Math.floor(Math.random() * allchars.length)];
+randomChar = Thor;
+//const randomChar = allchars[Math.floor(Math.random() * allchars.length)];
 const win = document.getElementById("win");
 var Characters = ["Iron Man", "Captain America (Steve Rogers)",
     "Spider-Man", "Loki (Sacred Timeline)", "Loki (Variant L1130)",
@@ -226,11 +264,20 @@ var Characters = ["Iron Man", "Captain America (Steve Rogers)",
     "Ms. Marvel", "Batroc", "Laufey", "Lilia Calderu", "Luis",
     "Baron Zemo", "Cassandra Nova", "Namor", "Valkyrie", "Vision",
     "Volstagg", "Nakia", "N.A.T.A.L.I.E.", "Nebula", "Makkari",
-    "Malekith", "Mantis", "Miek", "Miss Minutes", "Morris"];
+    "Malekith", "Mantis", "Miek", "Miss Minutes", "Morris", "Ramonda",
+    "Invisible Woman", "Mister Fantastic", "Scarlet Scarab",
+    "Mister Fantastic (Illuminati Assembled Universe)", "Yon-Rogg",
+    "Human Torch", "Human Torch (Deadpool and Wolverine)", "Talos",
+    "Taweret", "The Thing", "M.O.D.O.K.", "Christine Palmer", "Karen Page",
+    "May Parker", "Ammit", "Arthur Harrow", "Katy Chen", "Flag Smasher",
+    "Jasper Sitwell", "Silver Surfer", "Surtur", "Dar-Benn", "Foggy Nelson",
+    "Galactus", "G'iah", "Harley Keener", "H.E.R.B.I.E.", "B-15", "Michelle Jones",
+    "Ned Leeds", "Zuri", "Xu Xialing", "Justin Hammer"];
 var aliases = {
     "quentin beck": "Mysterio",
     "quake": "Quake",
     "quicksilver": "Quicksilver",
+    "queen ramonda": "Ramonda",
     "quill": "Star-Lord",
     "warlock": "Adam Warlock",
     "wu-Gulliver": "Alice Wu-Gulliver",
@@ -238,6 +285,7 @@ var aliases = {
     "wilson": "Captain America (Sam Wilson)",
     "wilson‎ ": "Deadpool",
     "wade wilson": "Deadpool",
+    "woman": "Invisible Woman",
     "williams": "Ironheart",
     "werewolf": "Jack Russell",
     "wilson fisk": "Kingpin",
@@ -266,6 +314,8 @@ var aliases = {
     "evolutionary": "High Evolutionary",
     "eric killmonger": "Killmonger",
     "extremis‎": "Maya Hansen",
+    "elastic": "Mister Fantastic",
+    "elfaouly": "Scarlet Scarab",
     "elena rodriguez": "Yo-Yo",
     "romanoff": "Black Widow",
     "rogers": "Captain America (Steve Rogers)",
@@ -276,8 +326,13 @@ var aliases = {
     "rabbit": "Floor",
     "robbins": "Hood",
     "riri williams": "Ironheart",
+    "reed richards": "Mister Fantastic",
+    "reed richards‎": "Mister Fantastic (Illuminati Assembled Universe)",
+    "richards": "Mister Fantastic",
+    "richards‎": "Mister Fantastic (Illuminati Assembled Universe)",
     "rambeau": "Monica Rambeau",
     "rescue": "Pepper Potts",
+    "ramonda": "Ramonda",
     "ravonna renslayer": "Ravonna Renslayer",
     "renslayer": "Ravonna Renslayer",
     "red guardian": "Red Guardian",
@@ -290,6 +345,7 @@ var aliases = {
     "reynolds": "Sentry",
     "rhodey": "War Machine",
     "rhodes": "War Machine",
+    "rogg": "Yon-Rogg",
     "rodriguez": "Yo-Yo",
     "t'challa": "Black Panther (T'Challa)",
     "the duck": "Byrdie the Duck",
@@ -298,6 +354,8 @@ var aliases = {
     "the god butcher": "Gorr the God Butcher",
     "timely": "He Who Remains",
     "the hood": "Hood",
+    "torch": "Human Torch",
+    "torch‎": "Human Torch (Deadpool and Wolverine)",
     "tony stark": "Iron Man",
     "the conqueror": "Kang the Conqueror",
     "timely‎": "Kang the Conqueror",
@@ -305,16 +363,25 @@ var aliases = {
     "thor": "Mighty Thor",
     "thaddeus ross": "Red Hulk",
     "tommy maximoff": "Tommy Maximoff",
+    "talos": "Talos",
     "taskmaster": "Taskmaster",
+    "taweret": "Taweret",
+    "teefs": "Teefs",
     "thanos": "Thanos",
     "the ancient one": "Ancient One",
     "thena": "Thena",
+    "the thing": "The Thing",
+    "thing‎": "The Thing",
     "thor‎": "Thor",
     "trevor slattery": "Trevor Slattery",
+    "the watcher": "Uatu",
     "timely‎‎": "Victor Timely",
     "toomes": "Vulture",
+    "the wasp": "Wasp",
+    "yellowjacket": "M.O.D.O.K.",
     "yelena": "Yelena",
     "yondu": "Yondu",
+    "yon-rogg": "Yon-Rogg",
     "yoyo": "Yo-Yo",
     "yo-yo": "Yo-Yo",
     "uatu": "Uatu",
@@ -322,9 +389,11 @@ var aliases = {
     "ulysses klaue": "Ulysses Klaue",
     "u.s. agent": "U.S. Agent",
     "ikaris": "Ikaris",
+    "invisible woman": "Invisible Woman",
     "ironheart": "Ironheart",
     "iron man": "Iron Man",
     "iron monger": "Iron Monger",
+    "illuminati": "Mister Fantastic (Illuminati Assembled Universe)",
     "ivan antonovich vanko": "Whiplash",
     "obsidian": "Cull Obsidian",
     "obadiah stane": "Iron Monger",
@@ -337,7 +406,10 @@ var aliases = {
     "panther": "Black Panther (Shuri)",
     "panther‎": "Black Panther (T'Challa)",
     "poindexter": "Bullseye",
+    "palmer": "Christine Palmer",
     "parker robbins": "Hood",
+    "page": "Karen Page",
+    "parker‎": "May Parker",
     "photon": "Monica Rambeau",
     "peggy carter": "Peggy Carter",
     "pepper potts": "Pepper Potts",
@@ -359,13 +431,16 @@ var aliases = {
     "alice wu-gulliver": "Alice Wu-Gulliver",
     "alioth": "Alioth",
     "america chavez": "America Chavez",
+    "ammit": "Ammit",
     "aneka": "Aneka",
     "ant-man": "Ant-Man",
     "arishem the judge": "Arishem",
+    "arthur harrow": "Arthur Harrow",
     "ayo": "Ayo",
     "america": "Captain America (Sam Wilson)",
     "america‎": "Captain America (Steve Rogers)",
     "ava starr": "Ghost",
+    "awkafina": "Katy Chen",
     "alexei andreovitch": "Red Guardian",
     "accuser": "Ronan the Accuser",
     "antonia dreykov": "Taskmaster",
@@ -383,11 +458,18 @@ var aliases = {
     "strange": "Doctor Strange",
     "stephen strange": "Doctor Strange",
     "stane": "Ezekiel Stane",
+    "smasher": "Flag Smasher",
     "sol": "Floor",
     "starr": "Ghost",
+    "storm": "Human Torch",
+    "storm‎": "Human Torch (Deadpool and Wolverine)",
+    "sue storm": "Invisible Woman",
+    "susan storm": "Invisible Woman",
+    "storm‎‎": "Invisible Woman",
     "stark": "Iron Man",
     "stane‎": "Iron Monger",
     "swordsman": "Swordsman",
+    "sitwell": "Jasper Sitwell",
     "samuel sterns": "Leader",
     "sterns": "Leader",
     "sallis": "Man-Thing",
@@ -397,6 +479,8 @@ var aliases = {
     "shostakov": "Red Guardian",
     "skull": "Red Skull",
     "schmidt": "Red Skull",
+    "scarlet scarab": "Scarlet Scarab",
+    "scarab": "Scarlet Scarab",
     "scarlet witch": "Scarlet Witch",
     "sentry": "Sentry",
     "sersi": "Sersi",
@@ -404,11 +488,15 @@ var aliases = {
     "sharon carter": "Sharon Carter",
     "she-hulk": "She-Hulk",
     "sif": "Sif",
+    "silver surfer": "Silver Surfer",
+    "surfer": "Silver Surfer",
     "speed": "Tommy Maximoff",
     "spider-man": "Spider-Man",
     "sprite": "Sprite",
     "star-lord": "Star-Lord",
+    "surtur": "Surtur",
     "sylvie": "Sylvie",
+    "skrull": "Talos",
     "slattery": "Trevor Slattery",
     "soldier": "Winter Soldier",
     "slingshot": "Yo-Yo",
@@ -418,6 +506,7 @@ var aliases = {
     "duck": "Byrdie the Duck",
     "denvers": "Captain Marvel",
     "dog": "Cosmo",
+    "dar-benn": "Dar-Benn",
     "daredevil": "Daredevil",
     "deadpool": "Deadpool",
     "death": "Death",
@@ -429,6 +518,7 @@ var aliases = {
     "druig": "Druig",
     "duquesne": "Swordsman",
     "don": "Mobius",
+    "darren cross": "M.O.D.O.K.",
     "dora milaje‎‎": "Okoye",
     "daisy johnson": "Quake",
     "dreykov": "Taskmaster",
@@ -436,15 +526,21 @@ var aliases = {
     "falcon": "Captain America (Sam Wilson)",
     "falcon‎": "Falcon (Joaquin Torres)",
     "fandral": "Fandral",
+    "flag smasher": "Flag Smasher",
     "floor": "Floor",
+    "foggy nelson": "Foggy Nelson",
     "frigga": "Frigga",
     "fisk": "Kingpin",
     "foster": "Mighty Thor",
+    "fantastic": "Mister Fantastic",
+    "fantastic‎": "Mister Fantastic (Illuminati Assembled Universe)",
     "fury": "Nick Fury",
     "frank castle": "Punisher",
     "glaive": "Corvus Glaive",
+    "galactus": "Galactus",
     "gamora": "Gamora",
     "ghost": "Ghost",
+    "g'iah": "G'iah",
     "gilgamesh": "Gilgamesh",
     "goose": "Goose",
     "gorr the god butcher": "Gorr the God Butcher",
@@ -453,30 +549,43 @@ var aliases = {
     "groot": "Groot",
     "grant": "Moon Knight",
     "guardian": "Red Guardian",
+    "grimm": "The Thing",
     "harkness": "Agatha Harkness",
+    "harrow": "Arthur Harrow",
     "happy hogan": "Happy Hogan",
     "hogan": "Happy Hogan",
+    "harley keener": "Harley Keener",
     "hawkeye": "Hawkeye",
     "heimdall": "Heimdall",
     "hela": "Hela",
+    "herbie": "H.E.R.B.I.E.",
+    "h.e.r.b.i.e.": "H.E.R.B.I.E.",
     "he who remains": "He Who Remains",
     "high evolutionary": "High Evolutionary",
     "hogun": "Hogun",
     "hood": "Hood",
     "hulk": "Hulk",
+    "human torch": "Human Torch",
+    "human torch (deadpool and wolverine)": "Human Torch (Deadpool and Wolverine)",
+    "hunter b-15": "B-15",
     "hammer": "Justin Hammer",
     "hill": "Maria Hill",
     "hansen": "Maya Hansen",
-    "hart": "Mrs.Hart",
-    "hulk": "Red Hulk",
+    "hart": "Mrs. Hart",
+    "hulk‎": "Red Hulk",
     "hope van dyne": "Wasp",
     "judge": "Arishem",
     "joaquin torres": "Falcon (Joaquin Torres)",
+    "johnny storm": "Human Torch",
+    "johnny storm‎": "Human Torch (Deadpool and Wolverine)",
     "jack duquesne": "Swordsman",
     "jack russell": "Jack Russell",
+    "jasper sitwell": "Jasper Sitwell",
     "jennifer kale": "Jennifer Kale",
     "justin hammer": "Justin Hammer",
+    "jones": "Michelle Jones",
     "jane foster": "Mighty Thor",
+    "john krasinski": "Mister Fantastic (Illuminati Assembled Universe)",
     "jake lockely": "Moon Knight",
     "johnson": "Quake",
     "johann schmidt": "Red Skull",
@@ -487,17 +596,22 @@ var aliases = {
     "james rhodes": "War Machine",
     "james buchanan barnes": "Winter Soldier",
     "killian": "Aldrich Killian",
+    "karli morgenthau": "Flag Smasher",
+    "keener": "Harley Keener",
     "kale": "Jennifer Kale",
     "kaecilius": "Kaecilius",
     "kahhori": "Kahhori",
     "kang the conqueror": "Kang the Conqueror",
+    "karen page": "Karen Page",
     "kate bishop": "Kate Bishop",
+    "katy chen": "Katy Chen",
     "khonshu": "Khonshu",
     "killmonger": "Killmonger",
     "kingo": "Kingo",
     "kingpin": "Kingpin",
     "korg": "Korg",
     "kraglin obfonteri": "Kraglin Obfonteri",
+    "krasinski": "Mister Fantastic (Illuminati Assembled Universe)",
     "knight": "Moon Knight",
     "kamala khan": "Ms. Marvel",
     "khan": "Ms. Marvel",
@@ -515,22 +629,30 @@ var aliases = {
     "laufeyson‎": "Loki (Variant L1130)",
     "luis": "Luis",
     "lylla": "Lylla",
+    "leeds": "Ned Leeds",
+    "layla el-faouly": "Scarlet Scarab",
     "lord": "Star-Lord",
     "loki": "Sylvie",
     "laufeyson‎‎": "Sylvie",
     "zemo": "Baron Zemo",
     "zeke stane": "Ezekiel Stane",
+    "zendaya": "Michelle Jones",
     "zelma stanton": "Zelma Stanton",
+    "zuri": "Zuri",
     "xavier": "Cassandra Nova",
     "xu wenwu": "Mandarin",
     "xu shang-chi": "Shang-Chi",
+    "xu xialing": "Xu Xialing",
+    "xialing": "Xu Xialing",
     "coulson": "Agent Coulson",
     "chavez": "America Chavez",
-    "captain america (sam wilson)": "Captain America (Steve Wilson)",
+    "crocodile": "Ammit",
+    "captain america (sam wilson)": "Captain America (Sam Wilson)",
     "captain america (steve rogers)": "Captain America (Steve Rogers)",
     "captain marvel": "Captain Marvel",
     "carol denvers": "Captain Marvel",
     "cassandra nova": "Cassandra Nova",
+    "christine palmer": "Christine Palmer",
     "collector": "Collector",
     "corvus glaive": "Corvus Glaive",
     "cosmo": "Cosmo",
@@ -539,7 +661,9 @@ var aliases = {
     "clint barton": "Hawkeye",
     "celui qui demeure": "He Who Remains",
     "conqueror": "Kang the Conqueror",
+    "chen": "Katy Chen",
     "calderu": "Lilia Calderu",
+    "cross": "M.O.D.O.K.",
     "ch'ah toh almehen": "Namor",
     "carter": "Peggy Carter",
     "castle": "Punisher",
@@ -550,7 +674,7 @@ var aliases = {
     "victor timely": "He Who Remains",
     "victor timely‎": "Kang the Conqueror",
     "void": "Sentry",
-    "vallentina allegra de fontaine": "Vallentina Allegra de Fontaine",
+    "valentina allegra de fontaine": "Valentina Allegra de Fontaine",
     "valkyrie": "Valkyrie",
     "victor timely‎‎": "Victor Timely",
     "vision": "Vision",
@@ -568,27 +692,34 @@ var aliases = {
     "bullseye": "Bullseye",
     "byrdie the duck": "Byrdie the Duck",
     "brock rumlow": "Crossbones",
+    "benn": "Dar-Benn",
     "bloodstone": "Elsa Bloodstone",
     "butcher": "Gorr the God Butcher",
     "barton": "Hawkeye",
     "bruce banner": "Hulk",
     "banner": "Hulk",
+    "b-15": "B-15",
     "bishop": "Kate Bishop",
     "beck": "Mysterio",
     "bob reynolds": "Sentry",
     "broker": "Sharon Carter",
+    "benjamin grimm": "The Thing",
+    "ben grimm": "The Thing",
+    "brunnhilde": "Valkyrie",
     "billy maximoff": "William Maximoff",
     "bucky barnes": "Winter Soldier",
     "barnes": "Winter Soldier",
     "belova": "Yelena",
     "natasha romanoff": "Black Widow",
     "nova": "Cassandra Nova",
+    "nelson": "Foggy Nelson",
     "n'jobu": "Killmonger",
     "nakia": "Nakia",
     "namor": "Namor",
     "n.a.t.a.l.i.e.": "N.A.T.A.L.I.E.",
     "natalie": "N.A.T.A.L.I.E.",
     "nebula": "Nebula",
+    "ned leeds": "Ned Leeds",
     "nick fury": "Nick Fury",
     "night": "Spider-Man",
     "midnight angel": "Aneka",
@@ -598,6 +729,7 @@ var aliases = {
     "matthew murdock": "Daredevil",
     "maw": "Ebony Maw",
     "maya lopez": "Echo",
+    "morgenthau": "Flag Smasher",
     "mother": "Frigga",
     "makkari": "Makkari",
     "malekith": "Malekith",
@@ -606,11 +738,18 @@ var aliases = {
     "mantis": "Mantis",
     "maria hill": "Maria Hill",
     "maya hansen": "Maya Hansen",
+    "may parker": "May Parker",
+    "michelle jones": "Michelle Jones",
+    "mj": "Michelle Jones",
     "miek": "Miek",
     "mighty thor": "Mighty Thor",
     "miss minutes": "Miss Minutes",
+    "mister fantastic": "Mister Fantastic",
+    "mister fantastic (illuminati assembled universe)": "Mister Fantastic (Illuminati Assembled Universe)",
     "minutes": "Miss Minutes",
     "mobius": "Mobius",
+    "modok": "M.O.D.O.K.",
+    "m.o.d.o.k.": "M.O.D.O.K.",
     "monica rambeau": "Monica Rambeau",
     "moon knight": "Moon Knight",
     "morris": "Morris",
@@ -1317,6 +1456,142 @@ function Guess(){
             case "Morris":
                 Characters[163] = "";
                 run(Morris);
+                break;
+            case "Ramonda":
+                Characters[164] = "";
+                run(Ramonda);
+                break;
+            case "Invisible Woman":
+                Characters[165] = "";
+                run(Invis);
+                break;
+            case "Mister Fantastic":
+                Characters[166] = "";
+                run(Fantastic);
+                break;
+            case "Scarlet Scarab":
+                Characters[167] = "";
+                run(Scarab);
+                break;
+            case "Mister Fantastic (Illuminati Assembled Universe)":
+                Characters[168] = "";
+                run(ReedIll);
+                break;
+            case "Yon-Rogg":
+                Characters[169] = "";
+                run(Yon);
+                break;
+            case "Human Torch":
+                Characters[170] = "";
+                run(HumanTorch);
+                break;
+            case "Human Torch (Deadpool and Wolverine)":
+                Characters[171] = "";
+                run(HumanTorchDeadpool);
+                break;
+            case "Talos":
+                Characters[172] = "";
+                run(Talos);
+                break;
+            case "Taweret":
+                Characters[173] = "";
+                run(Taweret);
+                break;
+            case "The Thing":
+                Characters[174] = "";
+                run(TheThing);
+                break;
+            case "M.O.D.O.K.":
+                Characters[175] = "";
+                run(Modok);
+                break;
+            case "Christine Palmer":
+                Characters[176] = "";
+                run(Christine);
+                break;
+            case "Karen Page":
+                Characters[177] = "";
+                run(Karen);
+                break;
+            case "May Parker":
+                Characters[178] = "";
+                run(May);
+                break;
+            case "Ammit":
+                Characters[179] = "";
+                run(Ammit);
+                break;
+            case "Arthur Harrow":
+                Characters[180] = "";
+                run(Arthur);
+                break;
+            case "Katy Chen":
+                Characters[181] = "";
+                run(Katy);
+                break;
+            case "Flag Smasher":
+                Characters[182] = "";
+                run(FlagS);
+                break;
+            case "Jasper Sitwell":
+                Characters[183] = "";
+                run(Jasper);
+                break;
+            case "Silver Surfer":
+                Characters[184] = "";
+                run(Silver);
+                break;
+            case "Surtur":
+                Characters[185] = "";
+                run(Surtur);
+                break;
+            case "Dar-Benn":
+                Characters[186] = "";
+                run(Dar);
+                break;
+            case "Foggy Nelson":
+                Characters[187] = "";
+                run(Foggy);
+                break;
+            case "Galactus":
+                Characters[188] = "";
+                run(Galactus);
+                break;
+            case "G'iah":
+                Characters[189] = "";
+                run(Giah);
+                break;
+            case "Harley Keener":
+                Characters[190] = "";
+                run(Harley);
+                break;
+            case "H.E.R.B.I.E.":
+                Characters[191] = "";
+                run(Herbie);
+                break;
+            case "B-15":
+                Characters[192] = "";
+                run(HunterB);
+                break;
+            case "Michelle Jones":
+                Characters[193] = "";
+                run(Mj);
+                break;
+            case "Ned Leeds":
+                Characters[194] = "";
+                run(Ned);
+                break;
+            case "Zuri":
+                Characters[195] = "";
+                run(Zuri);
+                break;
+            case "Xu Xialing":
+                Characters[196] = "";
+                run(Xialing);
+                break;
+            case "Justin Hammer":
+                Characters[197] = "";
+                run(Justin);
                 break;
         };
     };
