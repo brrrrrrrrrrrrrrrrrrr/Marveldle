@@ -224,8 +224,7 @@ const allchars = [IronMan, Cap, spid, LokiSac, LokiVar, Thor,
     Foggy, Galactus, Giah, Harley, Herbie, HunterB, Mj, Ned, Zuri, Xialing, Justin];
 const GuessArea = document.getElementById("Guess");
 const Input = document.getElementById("input");
-randomChar = Thor;
-//const randomChar = allchars[Math.floor(Math.random() * allchars.length)];
+const randomChar = allchars[Math.floor(Math.random() * allchars.length)];
 const win = document.getElementById("win");
 var Characters = ["Iron Man", "Captain America (Steve Rogers)",
     "Spider-Man", "Loki (Sacred Timeline)", "Loki (Variant L1130)",
@@ -1657,4 +1656,5 @@ function Win(guess){
     img.setAttribute("height", "500px");
     img.setAttribute("width", "500px");
     win.appendChild(img);
+
 }
